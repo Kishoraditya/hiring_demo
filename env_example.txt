@@ -1,0 +1,12 @@
+# API Keys for Role Research Agent
+# Copy this file to .env and fill in your actual API keys
+
+# Required: OpenAI API Key for LLM processing
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Optional: Search API Keys (at least one is recommended)
+TAVILY_API_KEY=your_tavily_api_key_here
+SERPER_API_KEY=your_serper_api_key_here
+
+# Optional: Database configuration
+DATABASE_URL=sqlite:///role_research.db 

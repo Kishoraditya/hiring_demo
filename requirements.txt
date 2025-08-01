@@ -1,0 +1,53 @@
+# Core Framework Dependencies
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+
+# AI/LLM Dependencies  
+openai
+langchain
+langchain-community
+langchain-openai
+
+# Web Scraping & Search
+playwright
+beautifulsoup4
+selenium
+duckduckgo-search
+aiohttp
+requests
+
+# Database
+asyncpg
+# sqlite3
+sqlalchemy
+
+# Data Processing
+pandas
+numpy
+
+# UI Framework
+streamlit
+plotly
+
+# Utilities
+python-dotenv
+click
+typer
+rich
+
+# Development & Testing
+pytest
+pytest-asyncio
+black
+flake8
+mypy
+
+# Optional: Enhanced Search APIs
+tavily-python
+#serper
+
+# System Dependencies (install separately)
+# For Ubuntu/Debian: sudo apt-get install python3-dev libpq-dev
+# For macOS: brew install postgresql

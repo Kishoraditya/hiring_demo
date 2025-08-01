@@ -1,0 +1,42 @@
+# MCP Integration Requirements
+# Install with: pip install -r requirements_mcp.txt
+
+# Core MCP library
+mcp>=1.0.0
+
+# Existing dependencies (keep these)
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+openai
+langchain
+langchain-community
+langchain-openai
+playwright
+beautifulsoup4
+selenium
+duckduckgo-search
+aiohttp
+requests
+asyncpg
+sqlalchemy
+pandas
+numpy
+streamlit
+plotly
+python-dotenv
+click
+typer
+rich
+pytest
+pytest-asyncio
+black
+flake8
+mypy
+tavily-python
+
+# Additional MCP-related packages
+asyncio-mqtt
+websockets
+httpx 
